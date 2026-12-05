@@ -24,16 +24,8 @@
       "note": "khach test 2",
       "created": "2026-12-05",
       "hwid": ""
-    },
-    {
-      "h": "7022dc97a8baac18af4a308046a1e8d0",
-      "exp": "2027-01-04",
-      "active": true,
-      "note": "key test tu dong",
-      "created": "2026-12-05",
-      "hwid": ""
     }
   ],
-  "updated": "2026-12-05 23:43:49",
-  "sig": "1eea92e402c1505437e10d5b6dd3574f7641cfb70a6b798a94efbb84aacd3d0d"
+  "updated": "2026-12-05 23:45:03",
+  "sig": "d7a74e87b8f5288bf004b1ec7e0821b7006dda830a1b0d80e974e06708baf0f7"
 }
