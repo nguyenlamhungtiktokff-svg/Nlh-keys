@@ -2,110 +2,94 @@
   "v": 1,
   "keys": [
     {
-      "h": "2507c816238b4c496a5ddf34127f47ef",
+      "h": "307978aed311bb85001f5ea9c986896e",
       "exp": "",
       "active": true,
       "note": "admin (ban giu)",
-      "created": "2026-12-05",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "1524db9cb0b46cc7c644f7a13068135b",
-      "exp": "2027-12-05",
-      "active": true,
-      "note": "khach test 1",
-      "created": "2026-12-05",
-      "hwid": ""
-    },
-    {
-      "h": "77a521774e3df56f9db62dcd0c85a58b",
-      "exp": "2027-12-05",
-      "active": true,
-      "note": "khach test 2",
-      "created": "2026-12-05",
-      "hwid": ""
-    },
-    {
-      "h": "14356aeda0e04a79efdaefaca6111a21",
+      "h": "4850b96c567dbf6fd0805da42ceef67e",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 01 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "8c892fc704afc984b5e9d689221e1d54",
+      "h": "15e2dbd9027578604b069fc89c120764",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 02 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "cca67c435dd156415ef1a3c42d01e581",
+      "h": "e9cd56b84c720574b89d6fa3bfd90ebd",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 03 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "81167c59dfdff2b2e464f5184bc12db6",
+      "h": "3e4db4116c6e6fc80d412a80e7facbec",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 04 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "dd67476716ef4685729ba733e50d9354",
+      "h": "c0646d1cea6c522e9a351f12b5fe9dde",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 05 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "cbaa1ba22a0c40ac4bc338e5159c9003",
+      "h": "ff56ea8dc7233e267f686e22f8f8467e",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 06 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "95a7affe4be9833746fd194ce6b2b968",
+      "h": "b1ad3b1593db81ca93d08457b61fa1b6",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 07 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "bc5a34c198adfbe580e883b9928f8b4f",
+      "h": "12d34c888434c0eb1f1e899fcadd7ef6",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 08 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "d9435188b137c02b46d89d7dd15b7ae5",
+      "h": "89037a0253e15accbd02843d0f203b77",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 09 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     },
     {
-      "h": "de716ba9c28f15a6e697549d32ab00b9",
+      "h": "2b981a717493dc84b7f102073628fc03",
       "exp": "2027-12-31",
       "active": true,
-      "note": "khach 12-2027",
-      "created": "2026-12-05",
+      "note": "khach 10 - 12/2027",
+      "created": "2026-12-06",
       "hwid": ""
     }
   ],
-  "updated": "2026-12-05 23:48:48",
-  "sig": "f2220371b3d9ac053492a840aea2198810389b1cf7fa7dc416868b6e46a26a36"
+  "updated": "2026-12-06 05:14:46",
+  "sig": "6ad42a655934d5afe1092114ba4006d7b9997a581f7c153c2ccbb2e73fa92d48"
 }
