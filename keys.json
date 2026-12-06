@@ -80,8 +80,16 @@
       "note": "khach 10 - 12/2027",
       "created": "2026-12-06",
       "hwid": ""
+    },
+    {
+      "h": "4850b96c567dbf6fd0805da42ceef67e",
+      "exp": "2027-12-31",
+      "active": true,
+      "note": "khach 01 - 12/2027",
+      "created": "2026-12-06",
+      "hwid": ""
     }
   ],
-  "updated": "2026-12-06 05:15:05",
-  "sig": "767c5a355a2cf2a1d9a0a5951f780f5b6153ab17a3ed86538f6ae61aee772e7c"
+  "updated": "2026-12-06 05:16:00",
+  "sig": "568fdc0603c318a35fde0fd98a7946da8a32f7057f4bcbb4ecbc6a043fa9d6ba"
 }
