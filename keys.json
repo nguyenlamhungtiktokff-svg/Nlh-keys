@@ -10,14 +10,6 @@
       "hwid": ""
     },
     {
-      "h": "4850b96c567dbf6fd0805da42ceef67e",
-      "exp": "2027-12-31",
-      "active": true,
-      "note": "khach 01 - 12/2027",
-      "created": "2026-12-06",
-      "hwid": "69e9438a766048e9"
-    },
-    {
       "h": "3e4db4116c6e6fc80d412a80e7facbec",
       "exp": "2027-12-31",
       "active": true,
@@ -90,6 +82,6 @@
       "hwid": ""
     }
   ],
-  "updated": "2026-12-07 17:34:22",
-  "sig": "4e94bfb69ea6ade05bae9f4657b94ab6803b0c4b4938d43e3614b8db89afc95a"
+  "updated": "2026-12-07 17:34:30",
+  "sig": "91eaf02ace45ff3bd69431086034d8b45c91accbc740154c9141240b9f107b92"
 }
