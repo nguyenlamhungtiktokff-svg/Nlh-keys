@@ -89,8 +89,16 @@
       "note": "khach 03 - 12/2027",
       "created": "2026-12-06",
       "hwid": ""
+    },
+    {
+      "h": "39747f7a261854a97c31be99597303ef",
+      "exp": "",
+      "active": true,
+      "note": "TEMP TEST revoke",
+      "created": "2026-12-08",
+      "hwid": ""
     }
   ],
-  "updated": "2026-12-08 05:05:20",
-  "sig": "0d54f8362b8aac8c3d43b06d68cbac0e10132206c3a4ed5456072cb0ea92cacf"
+  "updated": "2026-12-08 05:05:46",
+  "sig": "d975cae90d7c26e4a5a40209ab81ea8f5d6040135aae18b358e9b42c24bba1c4"
 }
