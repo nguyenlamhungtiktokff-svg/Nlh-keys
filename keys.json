@@ -96,9 +96,9 @@
       "active": true,
       "note": "TEMP TEST revoke",
       "created": "2026-12-08",
-      "hwid": ""
+      "hwid": "523a1a8efdb580d1"
     }
   ],
-  "updated": "2026-12-08 05:05:46",
-  "sig": "d975cae90d7c26e4a5a40209ab81ea8f5d6040135aae18b358e9b42c24bba1c4"
+  "updated": "2026-12-08 05:05:51",
+  "sig": "16b3fc24478932004b5587415db2210deef01763674e75ff8c18681723ac08de"
 }
