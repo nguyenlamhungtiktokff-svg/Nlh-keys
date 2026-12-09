@@ -15,7 +15,7 @@
       "active": true,
       "note": "khach 01 - 12/2027",
       "created": "2026-12-06",
-      "hwid": "",
+      "hwid": "523a1a8efdb580d1",
       "free": false
     },
     {
@@ -91,6 +91,6 @@
       "hwid": ""
     }
   ],
-  "updated": "2026-12-08 05:08:09",
-  "sig": "6b96bbb9adbe797401a0fc0b0d83770124f75e2e93631e7f4f5af01bdba0674a"
+  "updated": "2026-12-09 05:26:34",
+  "sig": "4f81917dbfd5017e3e9aaeaea7d228e314e5a851c3f703a0345ccedfde1c15a7"
 }
