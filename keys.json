@@ -7,7 +7,7 @@
       "active": true,
       "note": "admin (ban giu)",
       "created": "2026-12-06",
-      "hwid": "523a1a8efdb580d1"
+      "hwid": ""
     },
     {
       "h": "4850b96c567dbf6fd0805da42ceef67e",
@@ -91,6 +91,6 @@
       "hwid": ""
     }
   ],
-  "updated": "2026-12-09 05:45:51",
-  "sig": "980fd08cb42312994a8a79b1174f8aec28cc02020f87f6714b5f581a2c355497"
+  "updated": "2026-12-09 05:45:58",
+  "sig": "f75d0d622466ba5e3e0122bc537af1e2b421291e861c0cad86c0c9af3f75f7a5"
 }
